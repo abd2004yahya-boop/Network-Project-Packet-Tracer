@@ -17,6 +17,21 @@ The design uses VLAN segmentation with VLSM addressing, redundancy (EtherChannel
 
 All sites use VLAN 99 as the native VLAN and VLAN 999 (blackhole) for unused switch ports.
 
+![Network topology](screenshots/topology.png)
+
+### Branch details
+
+| Kuala Lumpur (HQ) | Penang |
+|---|---|
+| ![KL](screenshots/kl.png) | ![Penang](screenshots/penang.png) |
+
+| Malacca | Johor Bahru |
+|---|---|
+| ![Malacca](screenshots/malacca.png) | ![JB](screenshots/jb.png) |
+
+### WAN core
+![WAN core](screenshots/wan-core.png)
+
 ## Technologies implemented
 
 **Switching**
